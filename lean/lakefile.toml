@@ -1,0 +1,10 @@
+name = "a374242_unit"
+defaultTargets = ["A374242Unit"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "A374242Unit"
